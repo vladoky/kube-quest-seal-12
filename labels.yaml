@@ -1,0 +1,61 @@
+# ПЕЧАТЬ 12 — МЕТКИ
+# Среди зверей лишь один и хищник, и спокоен. Найди его.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: wolf
+  labels:
+    quest: seal-12
+    kind: beast
+    temper: wild
+spec:
+  containers:
+    - name: beast
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep 3600"]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: fox
+  labels:
+    quest: seal-12
+    kind: beast
+    temper: calm
+  annotations:
+    page: |
+      ПЕЧАТЬ 12 СНЯТА
+      ФРАГМЕНТ XII: onyx
+spec:
+  containers:
+    - name: beast
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep 3600"]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: owl
+  labels:
+    quest: seal-12
+    kind: bird
+    temper: calm
+spec:
+  containers:
+    - name: beast
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep 3600"]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bear
+  labels:
+    quest: seal-12
+    kind: beast
+    temper: angry
+spec:
+  containers:
+    - name: beast
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep 3600"]
